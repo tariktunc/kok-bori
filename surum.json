@@ -1,0 +1,24 @@
+{
+ "surum": "0.3.1",
+ "tarih": "2026-12-26",
+ "zorunlu": true,
+ "notlar": [
+  "Oyunun güncelleme adresi değişti",
+  "Ardından yeni sürüm kendiliğinden iner"
+ ],
+ "platformlar": {
+  "windows": {
+   "dosyalar": [
+    {
+     "yol": "data_KasabaCephesi_windows_x86_64/KasabaCephesi.dll",
+     "boyut": 1920000,
+     "sha256": "d3568966ac2ad4bda16f8c5a7e8c29b198fe34bd3bc097dd46af19e9af06ad5e",
+     "url": "https://tariktunc.github.io/kok-bori/parca-d3568966ac2ad4bda16f.gz",
+     "indirme": 572377,
+     "sikistirma": "gzip"
+    }
+   ],
+   "silinecek": []
+  }
+ }
+}
